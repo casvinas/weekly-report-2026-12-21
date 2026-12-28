@@ -39,13 +39,13 @@ details{background:var(--surface);border:1px solid var(--line);border-radius:18p
 <section class="hero" id="overview"><div><div class="eyebrow">Procurement Weekly Report</div><h1>采购工作周报<br><span style="color:var(--orange)">2026.12.21–12.27</span></h1><p>以“结论先行、数据渐进展开”的方式呈现本周下单金额、批次推进、在途物流、重点工作与风险计划。</p><div class="hero-meta"><span class="chip">统计区间 <strong>2026-12-21 至 2026-12-27</strong></span><span class="chip">统计日 <strong>2026-12-28</strong></span><span class="chip">上周基准 <strong>2026.12.14–12.20</strong></span></div></div><div class="hero-actions"><button class="btn btn-primary" id="exportPdf">导出 PDF</button><button class="btn" id="printView">打印预览</button></div></section>
 <section class="section"><div class="section-head"><div><div class="section-kicker">At a glance</div><h2>本周核心指标</h2></div><div class="section-note">首屏只保留最需要关注的 4 个数字，明细在后续章节按需展开。</div></div><div class="grid kpi-grid">
 <article class="card kpi"><div class="kpi-label">本周下单金额</div><div class="kpi-value">¥988,041.54</div><div class="kpi-foot"><span>上周 ¥507,377.25</span><span class="delta up">+94.7%</span></div></article>
-<article class="card kpi"><div class="kpi-label">批次完成率</div><div class="kpi-value">65.2%</div><div class="kpi-foot"><span>完成 15 / 计划 23 批</span><span class="delta down">8 批待审批</span></div></article>
+<article class="card kpi"><div class="kpi-label">批次完成率</div><div class="kpi-value">65.2%</div><div class="kpi-foot"><span>完成 15 / 计划 23 批</span><span class="delta down">8 批待财务付款</span></div></article>
 <article class="card kpi"><div class="kpi-label">有效在途</div><div class="kpi-value">57</div><div class="kpi-foot"><span>全表 60 批，公式异常 3 批</span><span style="color:var(--blue);font-weight:700">12.28 快照</span></div></article>
 <article class="card kpi"><div class="kpi-label">在途异常率</div><div class="kpi-value">21.1%</div><div class="kpi-foot"><span>异常 12 / 有效 57 批</span><span class="delta up">较上期 -1.5pp</span></div></article>
 </div></section>
 <section class="section"><div class="section-head"><div><div class="section-kicker">Key takeaways</div><h2>三句话看懂本周</h2></div><div class="section-note">将周报长段落压缩为可扫描的结论卡片，点击卡片可查看对应章节。</div></div><div class="grid insight-grid">
 <article class="card insight" data-jump="trend"><div class="icon-dot">01</div><h3>下单环比近翻倍</h3><p>本周 988,041.54 元，环比 +94.7%，创 7 月底以来单周新高。</p></article>
-<article class="card insight" data-jump="batch"><div class="icon-dot">02</div><h3>8 批滞留审批</h3><p>全部卡在宾哥审批，最长滞留 5 天，压制下周备货节奏。</p></article>
+<article class="card insight" data-jump="batch"><div class="icon-dot">02</div><h3>8 批滞留财务付款</h3><p>宾哥 12.26 已全部审批，实际卡在财务付款，最长滞留 5 天。</p></article>
 <article class="card insight" data-jump="logistics"><div class="icon-dot">03</div><h3>在途回升至 60 批</h3><p>有效异常率 21.1%，较上期回落；BP008 已超期 226 天。</p></article>
 </div></section>
 <section class="section" id="trend"><div class="section-head"><div><div class="section-kicker">Order trend</div><h2>下单金额与结构</h2></div><div class="section-note">近四周走势帮助识别冲高来源，项目贡献展示本周集中度。</div></div><div class="grid two-col">
@@ -75,7 +75,7 @@ details{background:var(--surface);border:1px solid var(--line);border-radius:18p
 <tr><td>菲律宾·尔木萄</td><td class="num">3,672.00</td><td class="num">0.37%</td><td class="num">1,859.20</td><td class="num" style="color:var(--green)">+97.5%</td></tr>
 <tr class="total"><td>合计</td><td class="num">988,041.54</td><td class="num">100.00%</td><td class="num">507,377.25</td><td class="num" style="color:var(--green)">+94.7%</td></tr>
 </tbody></table></div></div></article></section>
-<section class="section" id="batch"><div class="section-head"><div><div class="section-kicker">Batch progress</div><h2>采购批次推进</h2></div><div class="section-note">完成率 65.2%，前松后紧，8 批滞留审批是本周最大堵点。</div></div><div class="grid two-col">
+<section class="section" id="batch"><div class="section-head"><div><div class="section-kicker">Batch progress</div><h2>采购批次推进</h2></div><div class="section-note">完成率 65.2%，前松后紧，8 批滞留财务付款是本周最大堵点。</div></div><div class="grid two-col">
 <article class="card panel"><div class="progress-layout"><div class="ring" style="background:conic-gradient(var(--orange) 0 65.2%,#f0f0f2 65.2% 100%)"><div class="ring-inner"><div class="ring-value">65.2%</div><div class="ring-label">完成率</div></div></div><div><div class="mini-stats"><div class="mini-stat"><strong>23</strong><span>计划批次</span></div><div class="mini-stat"><strong>15</strong><span>下单完成</span></div><div class="mini-stat"><strong style="color:var(--red)">8</strong><span>未完成</span></div></div><p class="subtle" style="margin-top:16px">上周 7 批最新状态已补录为 7/7＝100%；本周平均完成周期 2.20 天。</p></div></div><div style="margin-top:24px"><div class="panel-title" style="margin-bottom:12px">批次按项目</div><div class="bar-list">
 <div class="bar-row"><span>墨西哥</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="bar-value">6 / 11</span></div>
 <div class="bar-row"><span>马来西亚</span><div class="bar-track"><div class="bar-fill" style="width:71.4%"></div></div><span class="bar-value">5 / 7</span></div>
@@ -83,11 +83,11 @@ details{background:var(--surface);border:1px solid var(--line);border-radius:18p
 <div class="bar-row"><span>越南</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="bar-value">1 / 1</span></div>
 <div class="bar-row"><span>泰国</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="bar-value">1 / 1</span></div>
 </div></div></article>
-<article class="card panel"><div class="panel-head"><div class="panel-title">审批堵点</div><span class="badge red">8 批宾哥审批</span></div><div class="stack">
-<div class="list-card"><h4>cw1264 <span class="badge orange">滞留 5 天</span></h4><p>马来西亚·尔木萄，12-23 提交，滞留最久。</p></div>
-<div class="list-card"><h4>MCG198 系列 5 批 <span class="badge orange">12-24/25 提交</span></h4><p>MCG198-6 至 -10，跨铂林、博洋、集多宝、爱悦、SONGFUL 五家供应商。</p></div>
-<div class="list-card"><h4>MYQ132 / PHLQ093 <span class="badge orange">滞留 4 天</span></h4><p>分别来自马来西亚与菲律宾，均卡在宾哥审批。</p></div>
-</div><p class="subtle" style="margin-top:16px">周六单日完成 9 批，是本周完成量最大的一天。</p></article>
+<article class="card panel"><div class="panel-head"><div class="panel-title">财务付款卡点</div><span class="badge red">8 批待付款</span></div><div class="stack">
+<div class="list-card"><h4>cw1264 <span class="badge orange">滞留 5 天</span></h4><p>马来西亚·尔木萄，宾哥 12.26 已审批，待财务付款，滞留最久。</p></div>
+<div class="list-card"><h4>MCG198 系列 5 批 <span class="badge orange">待财务付款</span></h4><p>MCG198-6 至 -10，宾哥 12.26 已审批，跨铂林、博洋、集多宝、爱悦、SONGFUL 五家供应商。</p></div>
+<div class="list-card"><h4>MYQ132 / PHLQ093 <span class="badge orange">滞留 4 天</span></h4><p>分别来自马来西亚与菲律宾，宾哥 12.26 已审批，待财务付款。</p></div>
+</div><p class="subtle" style="margin-top:16px">周六单日完成 9 批；未完成 8 批的宾哥审批日期均为 12.26，卡点在财务付款。</p></article>
 </div></section>
 <section class="section" id="logistics"><div class="section-head"><div><div class="section-kicker">In-transit logistics</div><h2>在途物流监控</h2></div><div class="section-note">在途规模升至 60 批，有效异常率 21.1%，较上期回落。</div></div><div class="grid kpi-grid">
 <article class="card kpi"><div class="kpi-label">全表在途</div><div class="kpi-value">60</div><div class="kpi-foot"><span>正常 45 / 异常 15</span></div></article>
@@ -123,7 +123,7 @@ details{background:var(--surface);border:1px solid var(--line);border-radius:18p
 <div class="timeline-item"><div class="timeline-date">12.27 周日</div><div class="timeline-body"><h4>无记录</h4><p>源表无该日记录，不虚构内容。</p></div></div>
 </div></section>
 <section class="section" id="risk"><div class="section-head"><div><div class="section-kicker">Risk & actions</div><h2>持续跟进项与风险</h2></div><div class="section-note">高风险默认展开，中风险点击查看详情与动作。</div></div><div class="grid risk-grid">
-<details class="risk-card" open><summary><span class="badge red">高风险</span> 8 批采购滞留宾哥审批</summary><div class="details-body"><p><strong>事实：</strong>cw1264 滞留 5 天，MCG198 系列 5 批及 MYQ132、PHLQ093 滞留 3–4 天。</p><p><strong>动作：</strong>宾哥周一优先清审批，采购跟进合同盖章。</p></div></details>
+<details class="risk-card" open><summary><span class="badge red">高风险</span> 8 批已过宾哥审批、滞留财务付款</summary><div class="details-body"><p><strong>事实：</strong>8 批宾哥审批日期均为 12.26，「下单完成」与付款截图/备注为空，滞留 3–5 天。</p><p><strong>动作：</strong>财务本周优先完成付款下单，采购回填付款截图并跟进爱悦等合同盖章。</p></div></details>
 <details class="risk-card" open><summary><span class="badge red">高风险</span> 巴西 BP008 超期 226 天</summary><div class="details-body"><p>货值 190,787 元，已赔付但清关未结；物流与财务限期给出清关结案时间表。</p></div></details>
 <details class="risk-card" open><summary><span class="badge red">高风险</span> 哈萨克 4 批异常超期</summary><div class="details-body"><p>B390/B391 超期 17 天、B393 10 天、B395 2 天，均无进展备注；项目负责人向立德/2299 索要节点说明。</p></div></details>
 <details class="risk-card medium"><summary><span class="badge orange">中风险</span> 越南两批查验退场重装</summary><div class="details-body"><p>VNQP104/VNQP105 需重新申报，MSDS 备用方案尚未落实。</p></div></details>
@@ -135,13 +135,13 @@ details{background:var(--surface);border:1px solid var(--line);border-radius:18p
 <section class="section" id="plan"><div class="section-head"><div><div class="section-kicker">Next week</div><h2>下周计划</h2></div><div class="section-note">统计区间 2026.12.28–01.03，按优先级切换。</div></div><article class="card plan-card"><div class="tabs" role="tablist" aria-label="下周计划优先级">
 <button class="tab active" data-tab="high" role="tab" aria-selected="true">高优先级</button><button class="tab" data-tab="daily" role="tab" aria-selected="false">每日 / 每周固定</button><button class="tab" data-tab="low" role="tab" aria-selected="false">中低优先级</button>
 </div><div class="tab-panel active" id="high" role="tabpanel"><ul class="plan-list">
-<li>清理 8 批宾哥审批积压，推动 MCG198 系列剩余 5 批完成下单（周一上午）。</li><li>哈萨克 4 批超期与越南 2 批查验查因，输出节点说明与 MSDS 备用方案。</li><li>墨西哥春节备货上表回执确认 1 月中全部发货（周一）。</li><li>临近超期批次盯仓：P731/B396/B397（12-29）、P730（12-30）、P729（12-31）。</li>
+<li>推动财务完成 8 批付款下单（宾哥 12.26 已全部审批）并回填付款截图，优先 MCG198 系列 5 批与 cw1264（周一上午）。</li><li>哈萨克 4 批超期与越南 2 批查验查因，输出节点说明与 MSDS 备用方案。</li><li>墨西哥春节备货上表回执确认 1 月中全部发货（周一）。</li><li>临近超期批次盯仓：P731/B396/B397（12-29）、P730（12-30）、P729（12-31）。</li>
 </ul></div><div class="tab-panel" id="daily" role="tabpanel" hidden><ul class="plan-list">
 <li>每日：万国一件代发检查异常、充值及仓租。</li><li>每日：马来在途库存检查并更新电子表。</li><li>每日：新顺顺-轩翔余额检查。</li><li>每日：墨西哥俏贝丽揽收情况及费用。</li><li>每周一：上周汇总、在途更新、物流汇总、管理层会议、采购建议、俏贝丽对接、AI 会议。</li>
 </ul></div><div class="tab-panel" id="low" role="tabpanel" hidden><ul class="plan-list">
 <li>巴西宠物/哈萨克正清报价闭环。</li><li>马来正报报关单与合同文件跟进。</li><li>新顺顺睡衣空运报价（周一拿到报价）。</li><li>WB/MIMO 工作台 AI 查询功能完善。</li><li>补录 12.27 工作日志与 M171–M173 装柜数据。</li>
 </ul></div></article></section>
-<section class="section"><div class="section-head"><div><div class="section-kicker">Data notes</div><h2>数据口径说明</h2></div><div class="section-note">默认折叠，仅在需要核对时展开。</div></div><details><summary>展开：数据源、筛选与复核口径</summary><div class="details-body"><p>数据源：每周下单金额表、采购批次表、在途物流表、工作日志；统计日 2026-12-28。</p><p>本周按周开始日期 2026-12-21 定位，上周基准 2026-12-14；批次按计划下单落在 12.21–12.27 筛选；在途取 12.28 全表快照 60 批；日志覆盖 12.21–12.26。</p><p>比例全部自算，14 个分项加总 988,041.54 元与汇总一致；异常 12 批货值 312,053.08 元；异常率 12÷57=21.1%；完成率 15÷23=65.2%。</p><p>未完成批次完成周期公式异常不引用；M171–M173 装柜为空不计入超期；缺值如实标注。</p></div></details></section>
+<section class="section"><div class="section-head"><div><div class="section-kicker">Data notes</div><h2>数据口径说明</h2></div><div class="section-note">默认折叠，仅在需要核对时展开。</div></div><details><summary>展开：数据源、筛选与复核口径</summary><div class="details-body"><p>数据源：每周下单金额表、采购批次表、在途物流表、工作日志；统计日 2026-12-28。</p><p>本周按周开始日期 2026-12-21 定位，上周基准 2026-12-14；批次按计划下单落在 12.21–12.27 筛选；在途取 12.28 全表快照 60 批；日志覆盖 12.21–12.26。</p><p>比例全部自算，14 个分项加总 988,041.54 元与汇总一致；异常 12 批货值 312,053.08 元；异常率 12÷57=21.1%；完成率 15÷23=65.2%。</p><p>卡点判定口径（2026.12.28 确认）：源表状态停留在「宾哥审批」不等于未审批，以「宾哥审批」日期是否填写为准；本周 8 批均已填（12.26），故卡点为财务付款。未完成批次完成周期公式异常不引用；M171–M173 装柜为空不计入超期；缺值如实标注。</p></div></details></section>
 <footer class="footer"><span>佛山柏灵创联电子商务服务有限公司 · 崔国强</span><span>采购工作周报（2026.12.21–12.27） · 统计日 2026-12-28</span></footer>
 </div>
 <script>
